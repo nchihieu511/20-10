@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời Chúc 20/10</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="content" class="fade-in">Hôm nay là 20 tháng 10</div>
+        <div id="options" style="display: none;">
+            <p>Liệu bạn sẽ chờ chứ</p>
+            <div class="buttons">
+                <button onclick="handleSelection()">Có chứ</button>
+                <button onclick="handleSelection()">Có thể</button>
+                <button onclick="handleSelection()">Kó</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
